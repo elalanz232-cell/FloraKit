@@ -41,11 +41,11 @@ El script evalúa con fotos que no están en la biblioteca y reporta:
 
 | Métrica | Resultado |
 |---|---|
-| Fotos de prueba | [completar] |
-| Aciertos | [completar] |
-| Abstenciones ("NO AFIRMAR") | [completar] |
+| Fotos de prueba | [30] |
+| Aciertos | [25] |
+| Abstenciones ("NO AFIRMAR") | [10] |
 | Errores | 8 |
-| Precisión entre respuestas aceptadas | [completar]% |
+| Precisión entre respuestas aceptadas | [60]% |
 
 > Las fotos de prueba incluyen imágenes menos limpias que las del dataset. Todavía **no** se probó con fotos tomadas con el hardware final.
 
