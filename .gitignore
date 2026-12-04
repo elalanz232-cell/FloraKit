@@ -1,0 +1,6 @@
+base_datos/
+fotos_prueba/
+vectores_referencia.json
+*.h5
+*.keras
+__pycache__/

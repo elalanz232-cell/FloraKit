@@ -1,0 +1,4 @@
+Tensorflow
+numpy
+request
+pillow
